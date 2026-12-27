@@ -1,0 +1,31 @@
+{
+  "name": "study-space-app",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Study Space - offline Android + iOS app (Capacitor wrapper around ../index.html)",
+  "type": "module",
+  "scripts": {
+    "fetch:assets": "node scripts/fetch-assets.mjs",
+    "build:web": "node scripts/build-web.mjs",
+    "icons": "node scripts/make-icons.mjs && capacitor-assets generate --android --assetPath resources && node scripts/fix-adaptive-icons.mjs",
+    "sync": "npm run build:web && cap sync android",
+    "build:apk": "npm run sync && node scripts/build-apk.mjs release",
+    "build:apk:debug": "npm run sync && node scripts/build-apk.mjs debug",
+    "sync:ios": "npm run build:web && cap sync ios",
+    "build:ipa": "node scripts/build-ipa.mjs",
+    "build:ipa:signed": "node scripts/build-ipa.mjs signed"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/app": "^9.0.3",
+    "@capacitor/core": "^9.2.1",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/local-notifications": "^9.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.1",
+    "playwright-core": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Keep the notification small icon through resource shrinking: it is only referenced by name
+     at runtime (LocalNotifications smallIcon = "ic_stat_study"). -->
+<resources xmlns:tools="http://schemas.android.com/tools"
+    tools:keep="@drawable/ic_stat_study" />

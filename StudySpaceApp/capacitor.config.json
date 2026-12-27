@@ -1,0 +1,21 @@
+{
+  "appId": "com.studyspace.app",
+  "appName": "Study Space",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "css",
+      "style": "LIGHT",
+      "initialViewportFitValueHint": "cover"
+    },
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_study",
+      "iconColor": "#24402f"
+    }
+  }
+}
